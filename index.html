@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Hops Bunny Sanctuary</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f7fff7;
+      color: #333;
+    }
+    header {
+      background: #8fd694;
+      padding: 20px;
+      text-align: center;
+      color: white;
+    }
+    nav {
+      background: #6abf69;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 10px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1583337130417-3346a1be7dee') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+    }
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px;
+    }
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 15px;
+      background: #8fd694;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Happy Hops Bunny Sanctuary</h1>
+    <p>Rescue • Rehabilitate • Rehome</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#bunnies">Our Bunnies</a>
+    <a href="#volunteer">Volunteer</a>
+    <a href="#donate">Donate</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="hero">
+    <h2>A Safe Haven for Every Bunny</h2>
+    <p>Providing love, care, and forever homes.</p>
+  </section>
+
+  <section id="about" class="container">
+    <h2>About Us</h2>
+    <p>
+      Happy Hops Bunny Sanctuary is a non-profit organisation dedicated to rescuing abandoned,
+      neglected, and unwanted rabbits. We provide veterinary care, socialisation, and loving
+      foster homes until each bunny finds a forever family.
+    </p>
+  </section>
+
+  <section id="bunnies" class="container">
+    <h2>Meet Some of Our Bunnies</h2>
+    <div class="card-grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1558944351-cd1f1b4f6a29" alt="Fluffy the bunny" />
+        <h3>Fluffy</h3>
+        <p>Gentle and affectionate. Loves cuddles and carrots.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1583512603806-077998240c7a" alt="Cocoa the bunny" />
+        <h3>Cocoa</h3>
+        <p>Playful and curious. Enjoys exploring and tunnels.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a" alt="Snowball the bunny" />
+        <h3>Snowball</h3>
+        <p>Calm and sweet. Perfect companion for a quiet home.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="volunteer" class="container">
+    <h2>Volunteer</h2>
+    <p>
+      We rely on passionate volunteers to help care for our rabbits, clean enclosures,
+      and support adoption events. Join us and make a difference.
+    </p>
+    <a class="btn" href="#contact">Sign Up</a>
+  </section>
+
+  <section id="donate" class="container">
+    <h2>Donate</h2>
+    <p>
+      Your donations help fund food, medical care, and safe housing. Every contribution
+      helps a bunny in need.
+    </p>
+    <a class="btn" href="#">Donate Now</a>
+  </section>
+
+  <section id="contact" class="container">
+    <h2>Contact Us</h2>
+    <p>Email: hello@happyhops.org</p>
+    <p>Phone: +44 1234 567890</p>
+    <p>Location: United Kingdom</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Happy Hops Bunny Sanctuary</p>
+  </footer>
+</body>
+</html>
